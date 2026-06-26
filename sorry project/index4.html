@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Final Question</title>
+    <link rel="stylesheet" href="style4.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="romantic-navbar">
+        <div class="nav-left">For my beautiful jan ❤️</div>
+        <div class="nav-right">
+            <a href="index.html" class="nav-home-btn">Home</a>
+        </div>
+    </nav>
+
+    <div class="main-final-container">
+        
+        <div class="cute-icon-wrapper">💝</div>
+        
+        <h1 class="final-heading">The Big Question...</h1>
+        
+        <p class="final-question-text">
+            Mere pyari jan mene puri koshish ki ke apko smile aur blush kara payu to ap muje btaye apne muje maaf kia? 🥺
+        </p>
+
+        <div class="buttons-wrapper">
+            <a href="success.html" class="btn-link">
+                <button class="yes-btn">Ha mene kardia ❤️</button>
+            </a>
+            
+            <button class="no-btn" id="runaway-btn">Nahi abhi nahi kia 😤</button>
+        </div>
+
+    </div>
+
+    <script>
+        const noBtn = document.getElementById('runaway-btn');
+
+        function moveButton() {
+            const container = document.querySelector('.main-final-container');
+            const containerRect = container.getBoundingClientRect();
+            const btnRect = noBtn.getBoundingClientRect();
+
+            const padding = 20;
+            const maxX = containerRect.width - btnRect.width - padding;
+            const maxY = containerRect.height - btnRect.height - padding;
+
+            const randomX = Math.floor(Math.random() * maxX);
+            const randomY = Math.floor(Math.random() * maxY);
+
+            noBtn.style.position = 'absolute';
+            noBtn.style.left = randomX + 'px';
+            noBtn.style.top = randomY + 'px';
+        }
+
+        noBtn.addEventListener('mouseenter', moveButton);
+        noBtn.addEventListener('click', moveButton);
+    </script>
+
+</body>
+</html>

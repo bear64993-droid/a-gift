@@ -1,0 +1,169 @@
+/* ==========================================================================
+   1. GLOBAL STYLING & BASE
+   ========================================================================== */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5e6eb; /* Soft pastel pink background */
+    font-family: 'Playfair Display', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+/* ==========================================================================
+   2. ROMANTIC NAVIGATION BAR (Top Freeze Bar)
+   ========================================================================== */
+.romantic-navbar {
+    width: 100%;
+    height: 60px;
+    background-color: #3a0214; /* Dark maroon navbar */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.nav-left {
+    font-family: 'Dancing Script', cursive;
+    color: #ffd7e3;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.nav-right .nav-home-btn {
+    color: #f7d0a3;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.nav-right .nav-home-btn:hover {
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   3. MAIN BOX STYLING (Bhari aur Impressive Card)
+   ========================================================================== */
+.main-box-proofs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 620px; /* Thoda mazeed bada aur solid layout text aur images ke liye */
+    background-color: #5c0926; /* Luxury Velvet Maroon */
+    border: 3px solid #7a163a; /* Subtle polished rose gold tone border edge */
+    border-radius: 28px;
+    padding: 40px;
+    margin-top: 90px; /* Navbar se thodi doori */
+    margin-bottom: 40px;
+    box-sizing: border-box;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+    text-align: center;
+}
+
+/* Heading Style */
+.proofs-heading {
+    font-family: 'Dancing Script', cursive;
+    font-size: 50px;
+    color: #f7d0a3; /* Luxury Rose Gold color */
+    margin-top: 0;
+    margin-bottom: 30px;
+    text-shadow: 2px 3px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* ==========================================================================
+   4. SCREENSHOTS GRID (Do Simple Frames)
+   ========================================================================== */
+.screenshots-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Dono images ke darmiyan behtareen gap */
+    width: 100%;
+    margin-bottom: 35px;
+}
+
+/* Image Frames with Soft Glow Background */
+.screenshot-frame {
+    width: 220px; /* Standard phone-screenshot scale width */
+    height: 400px;
+    background-color: #4a051d; /* Slightly darker inner background */
+    border: 2px solid #f7d0a3; /* Soft Gold Outline Border */
+    border-radius: 20px;
+    overflow: hidden; /* Taaki images rounded corners ke andar rayein */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease;
+}
+
+/* Hover karne par image thodi bari aur active lagegi */
+.screenshot-frame:hover {
+    transform: scale(1.03); 
+}
+
+/* Inside Image Handling */
+.screenshot-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Image bina stretch hue poore box me perfect set hogi */
+}
+
+/* ==========================================================================
+   5. TEXT LINES & ACTION BUTTON
+   ========================================================================== */
+.closing-text-block {
+    margin-bottom: 35px;
+}
+
+.text-line1 {
+    font-size: 18px;
+    color: #fff0f3;
+    font-style: italic;
+    margin: 0 0 10px 0;
+}
+
+.text-line2 {
+    font-size: 16px;
+    color: #ffd7e3;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* Button Wrapper */
+.btn-link-wrapper {
+    text-decoration: none;
+    width: 60%;
+}
+
+/* Fully Rounded Premium Action Button */
+.final-promise-btn {
+    width: 100%;
+    height: 50px;
+    background-color: #f7d0a3; /* Matching Rose Gold */
+    color: #3a0214;
+    border: none;
+    border-radius: 30px;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.final-promise-btn:hover {
+    background-color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+}

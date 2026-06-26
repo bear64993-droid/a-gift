@@ -1,0 +1,183 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5e6eb;
+    font-family: 'Playfair Display', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+.romantic-navbar {
+    width: 100%;
+    height: 60px;
+    background-color: #3a0214;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    box-sizing: border-box;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.nav-left {
+    font-family: 'Dancing Script', cursive;
+    color: #ffd7e3;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.nav-right .nav-home-btn {
+    color: #f7d0a3;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.nav-right .nav-home-btn:hover {
+    color: #ffffff;
+}
+
+.main-confession-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 750px;
+    background-color: #5c0926;
+    border: 3px solid #7a163a;
+    border-radius: 32px;
+    padding: 45px;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    box-sizing: border-box;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.cute-heading {
+    font-family: 'Dancing Script', cursive;
+    font-size: 52px;
+    color: #f7d0a3;
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+.confession-text-box {
+    background-color: rgba(74, 5, 29, 0.6);
+    border-radius: 20px;
+    padding: 25px 30px;
+    margin-bottom: 35px;
+    border: 1px solid rgba(247, 208, 163, 0.2);
+}
+
+.confession-para {
+    font-size: 18px;
+    color: #fff0f3;
+    line-height: 1.7;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.flirt-text {
+    font-family: 'Dancing Script', cursive;
+    font-size: 26px;
+    color: #ffd7e3;
+    margin: 0;
+}
+
+.memories-title {
+    font-size: 22px;
+    color: #f7d0a3;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.memories-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.memory-card {
+    position: relative;
+    height: 240px;
+    background-color: #3a0214;
+    border: 3px solid #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.memory-card:hover {
+    transform: scale(1.05) rotate(1.5deg);
+    border-color: #f7d0a3;
+}
+
+.memory-img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.heart-badge {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 5px 8px;
+    border-radius: 50px;
+    font-size: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.final-note {
+    font-size: 19px;
+    color: #fff0f3;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.btn-link-wrapper {
+    text-decoration: none;
+    width: 50%;
+}
+
+.cute-next-btn {
+    width: 100%;
+    height: 52px;
+    background-color: #f7d0a3;
+    color: #3a0214;
+    border: none;
+    border-radius: 30px;
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    letter-spacing: 1px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.cute-next-btn:hover {
+    background-color: #ffffff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.45);
+}
